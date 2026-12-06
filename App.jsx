@@ -1,4 +1,4 @@
-
+import SellerDashboard from "./pages/SellerDashboard";
 import { useState } from "react";
 import { supabase } from "./supabase";
 import {
