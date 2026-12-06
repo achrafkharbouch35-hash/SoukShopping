@@ -14,6 +14,11 @@ import {
 } from "lucide-react";
 
 export default function App() {
+  const currentPath = window.location.pathname;
+
+if (currentPath === "/seller") {
+  return <SellerDashboard />;
+}
   const [mode, setMode] = useState("login");
   const [role, setRole] = useState("customer");
   const [language, setLanguage] = useState("fr");
@@ -26,6 +31,8 @@ export default function App() {
     name: "",
     email: "",
     password: "",
+    
+ 
   });
 
   const ar = language === "ar";
